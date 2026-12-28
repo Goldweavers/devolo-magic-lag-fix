@@ -32,3 +32,7 @@ Did it work on another model? [Open an issue](../../issues) with your adapter mo
 Ça a marché sur un autre modèle ? [Ouvrez une issue](../../issues) avec le modèle, la version du microprogramme et vos pings avant et après.
 
 <sub>Independent guide, not affiliated with devolo or Blizzard Entertainment. / Guide indépendant, sans lien avec devolo ni Blizzard Entertainment.</sub>
+
+## License / Licence
+
+[CC BY 4.0](LICENSE) © [Goldweavers](https://github.com/Goldweavers)
