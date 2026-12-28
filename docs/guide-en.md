@@ -5,7 +5,7 @@
 This guide shows how to find out whether your powerline adapters cause your lag spikes, and how to fix it by turning off their power saving mode.
 
 > [!TIP]
-> **In a hurry?** Open the web page of **each** adapter, go to **System > Management**, turn off **power saving mode**, and save. Details in [Step 2](#step-2-turn-off-power-saving-mode).
+> **In a hurry?** Open the web page of **each** adapter, go to **System > Management**, clear **Power saving enabled**, and save. Details in [Step 2](#step-2-turn-off-power-saving-mode).
 
 - [Is this guide for you?](#is-this-guide-for-you)
 - [Why it happens](#why-it-happens)
@@ -77,15 +77,15 @@ If the maximum is far above the average, something between your PC and your rout
 1. Find the address of each adapter in the list of connected devices on your router. The free **devolo Home Network** app and the **devolo Cockpit** software can also open the adapter's page.
 2. Open that address in your browser, for example `http://192.168.1.10`.
 3. Go to **System > Management**.
-4. Find **power saving mode** and clear its checkbox. Depending on the firmware, it may be called *Powersave* or *Powersaving*.
+4. Clear **Power saving enabled**. On some models, the checkbox is called **Enable**, under the heading **Powersave mode**.
 5. Click the green **save** button (floppy disk icon).
 6. Reload the page and check that the box is still clear.
 7. Repeat on the other adapters.
 
 > [!CAUTION]
-> On the **Powerline** (PLC) page, do not click the button that leaves the powerline network. It would unpair the adapter and cut your connection.
+> On the **Powerline** page, do not click **Leave Powerline network**. It would unpair the adapter and cut your connection.
 
-You can leave **standby mode** on. It only starts when no powered-on device is connected to the adapter.
+You can leave **Standby** on. It only starts when no powered-on device is connected to the adapter.
 
 ## Step 3: Measure again
 
@@ -134,7 +134,7 @@ If you or your neighbors use VDSL, keep the automatic mode.
 
 ## Undo the change
 
-Go back to **System > Management** on each adapter, check the power saving box, and save.
+Go back to **System > Management** on each adapter, check the power saving box again, and save.
 
 ## FAQ
 
