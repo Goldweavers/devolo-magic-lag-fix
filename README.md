@@ -11,6 +11,8 @@ Dein Speedtest ist super, aber dein Onlinespiel friert ständig für einen Sekun
 
 Keine neue Hardware, keine Software, und jederzeit rückgängig zu machen.
 
+**Du hast einen Magic 2?** Laut Handbuch gibt es dort dieselbe Einstellung: siehe [Betroffene Modelle](docs/guide-de.md#betroffene-modelle).
+
 **➡️ [Zur Anleitung auf Deutsch](docs/guide-de.md)**
 
 ---
@@ -21,6 +23,8 @@ Your speed test looks great, but your online game keeps freezing for a split sec
 
 No new hardware, no software to install, and you can undo it at any time.
 
+**Do you have a Magic 2?** Its manual describes the same setting: see [Affected models](docs/guide-en.md#affected-models).
+
 **➡️ [Read the guide in English](docs/guide-en.md)**
 
 ---
@@ -30,6 +34,8 @@ No new hardware, no software to install, and you can undo it at any time.
 Votre test de débit est excellent, mais votre jeu en ligne se fige sans arrêt une fraction de seconde ? Sur nos CPL devolo Magic 1, l'essentiel du retard venait d'une simple case à cocher : le **mode d'économie d'énergie**.
 
 Aucun matériel à acheter, aucun logiciel à installer, et c'est réversible à tout moment.
+
+**Vous avez un Magic 2 ?** Son manuel décrit le même réglage : voir [Modèles concernés](docs/guide-fr.md#modèles-concernés).
 
 **➡️ [Lire le guide en français](docs/guide-fr.md)**
 

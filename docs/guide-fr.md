@@ -8,6 +8,7 @@ Ce guide explique comment savoir si vos CPL provoquent vos micro-coupures, et co
 > **Pressé ?** Ouvrez la page web de **chaque** boîtier, allez dans **Système > Gestion**, décochez **Mode d'économie d'énergie activé**, puis enregistrez. Le détail est à l'[étape 2](#étape-2--désactiver-léconomie-dénergie).
 
 - [Ce guide est-il pour vous ?](#ce-guide-est-il-pour-vous-)
+- [Modèles concernés](#modèles-concernés)
 - [D'où vient le problème](#doù-vient-le-problème)
 - [Étape 1 : mesurer avant de changer quoi que ce soit](#étape-1--mesurer-avant-de-changer-quoi-que-ce-soit)
 - [Étape 2 : désactiver l'économie d'énergie](#étape-2--désactiver-léconomie-dénergie)
@@ -34,7 +35,27 @@ Nous l'avons testé sur cette installation :
 | Côté box | devolo Magic 1 LAN 1-1 | 7.12.9.142 |
 | Côté PC | devolo Magic 1 WiFi 2-1 | 6.0.1 |
 
-Le jeu était Overwatch, sous Windows 10 avec une connexion fibre. Le Magic 2 LAN a le même réglage d'après son manuel, mais nous ne l'avons pas testé.
+Le jeu était Overwatch, sous Windows 10 avec une connexion fibre.
+
+## Modèles concernés
+
+Les manuels de ces modèles décrivent le même réglage, et presque tous préviennent que la latence peut en souffrir. Nous n'avons fait des mesures que sur deux modèles.
+
+| Modèle | Statut | Économie d'énergie d'origine, selon le manuel |
+|---|---|---|
+| Magic 1 LAN 1-1 | ✅ Testé | [2018](https://www.avxperten.dk/files/179523/mmo_62343043_1542640444_7673_1294.pdf) : **activée**<br>[édition plus récente](https://manuals.plus/m/2632798a6e080abc1bd605b765d27009933d9c4baff962d655dcbccfb9fc1a7f) : **désactivée** |
+| Magic 1 WiFi 2-1 | ✅ Testé | [2018](https://www.avxperten.dk/files/179519/mmo_62343046_1542618984_1914_27473.pdf) : pas clair¹<br>[2021](https://gzhls.at/blob/ldb/1/4/d/b/00d99cffc8207f0d111ad56a334b22cdbdc8.pdf) : **désactivée** |
+| Magic 1 WiFi mini | 📖 D'après le manuel | [manuel](https://m.media-amazon.com/images/I/B1kAgo6H3qS.pdf) : **désactivée** |
+| Magic 2 LAN 1-1 | 📖 D'après le manuel | [2018](https://asset.conrad.com/media10/add/160267/c1/-/de/001826344ML01/bedienungsanleitung-1826344-devolo-magic-2-lan-powerline-erweiterungsadapter-8255-ch-powerline-2400-mbits.pdf) : **activée**<br>[édition actuelle](https://www.devolo.de/media/ab/ba/ea/1753864023/Manual_devolo_Magic_2_LAN_DE_EN_FR_NL.pdf) : **désactivée** |
+| Magic 2 LAN triple | 📖 D'après le manuel | [manuel](https://asset.conrad.com/media10/add/160267/c1/-/en/002150839ML00/upute-za-rukovanje-2150839-devolo-magic-2-lan-triple-starter-kit-powerline-pocetni-komplet-8517-eu-powerline-2400-mbits.pdf) : **désactivée** |
+| Magic 2 LAN DINrail | 📖 D'après le manuel | [manuel](https://gzhls.at/blob/ldb/6/5/c/2/4c34171483691f74e40ce8256bcd869835ec.pdf) : **désactivée** |
+| Magic 2 WiFi next | 📖 D'après le manuel | [manuel](https://www.devolo.pl/media/30/b3/76/1753864182/Manual_devolo_Magic_2_WiFi_next_DE_EN_FR_NL.pdf) : **désactivée** |
+| Magic 2 WiFi 6 next | 📖 D'après le manuel | [manuel](https://www.devolo.de/media/fa/30/62/1779284429/devolo_Magic_2_WiFi_6_next_DE_EN_ES_FR_NL.pdf) : **désactivée** |
+| Magic 2 WiFi 2-1 | 📖 D'après le manuel | [2018](https://images-eu.ssl-images-amazon.com/images/I/A1yG6-hfvDS.pdf) : pas clair¹<br>2021 : **désactivée** |
+
+<sub>¹ Les manuels WiFi de 2018 appellent « PowerSave » le mode veille. Ils ne permettent donc pas de conclure.</sub>
+
+Ne vous fiez pas au réglage d'origine : l'économie d'énergie était activée sur nos deux boîtiers. **Vérifiez toujours le vôtre**, même sur un Magic 2. Vous avez un modèle que nous n'avons pas testé ? [Partagez vos mesures](../../../issues).
 
 ## D'où vient le problème
 
@@ -142,7 +163,7 @@ Retournez dans **Système > Gestion** sur chaque boîtier, recochez la case d'é
 À peine. Le manuel du Magic 1 LAN annonce 3,2 W au maximum.
 
 **Ce réglage est-il activé d'origine ?**
-Cela dépend de la version. Le manuel 2018 du Magic 1 LAN dit qu'il est activé, une édition plus récente dit qu'il est désactivé. Vérifiez le vôtre.
+Cela dépend du modèle et de son âge, voir [Modèles concernés](#modèles-concernés). Vérifiez le vôtre.
 
 **Le réglage peut-il revenir tout seul ?**
 Oui, après une réinitialisation. Appuyer plus de 10 secondes sur le bouton du boîtier efface vos réglages.

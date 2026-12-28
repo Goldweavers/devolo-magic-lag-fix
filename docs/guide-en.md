@@ -8,6 +8,7 @@ This guide shows how to find out whether your powerline adapters cause your lag 
 > **In a hurry?** Open the web page of **each** adapter, go to **System > Management**, clear **Power saving enabled**, and save. Details in [Step 2](#step-2-turn-off-power-saving-mode).
 
 - [Is this guide for you?](#is-this-guide-for-you)
+- [Affected models](#affected-models)
 - [Why it happens](#why-it-happens)
 - [Step 1: Measure before changing anything](#step-1-measure-before-changing-anything)
 - [Step 2: Turn off power saving mode](#step-2-turn-off-power-saving-mode)
@@ -34,7 +35,27 @@ We tested it on this setup:
 | Router side | devolo Magic 1 LAN 1-1 | 7.12.9.142 |
 | PC side | devolo Magic 1 WiFi 2-1 | 6.0.1 |
 
-The game was Overwatch, on Windows 10 with a fiber connection. The Magic 2 LAN has the same setting, according to its manual, but we have not tested it.
+The game was Overwatch, on Windows 10 with a fiber connection.
+
+## Affected models
+
+The manuals of these models describe the same setting, and almost all of them warn that latency may suffer. We only took measurements on two models.
+
+| Model | Status | Power saving out of the box, per the manual |
+|---|---|---|
+| Magic 1 LAN 1-1 | ✅ Tested | [2018](https://www.avxperten.dk/files/179523/mmo_62343043_1542640444_7673_1294.pdf): **on**<br>[later edition](https://manuals.plus/m/2632798a6e080abc1bd605b765d27009933d9c4baff962d655dcbccfb9fc1a7f): **off** |
+| Magic 1 WiFi 2-1 | ✅ Tested | [2018](https://www.avxperten.dk/files/179519/mmo_62343046_1542618984_1914_27473.pdf): unclear¹<br>[2021](https://gzhls.at/blob/ldb/1/4/d/b/00d99cffc8207f0d111ad56a334b22cdbdc8.pdf): **off** |
+| Magic 1 WiFi mini | 📖 Per the manual | [manual](https://m.media-amazon.com/images/I/B1kAgo6H3qS.pdf): **off** |
+| Magic 2 LAN 1-1 | 📖 Per the manual | [2018](https://asset.conrad.com/media10/add/160267/c1/-/de/001826344ML01/bedienungsanleitung-1826344-devolo-magic-2-lan-powerline-erweiterungsadapter-8255-ch-powerline-2400-mbits.pdf): **on**<br>[current edition](https://www.devolo.de/media/ab/ba/ea/1753864023/Manual_devolo_Magic_2_LAN_DE_EN_FR_NL.pdf): **off** |
+| Magic 2 LAN triple | 📖 Per the manual | [manual](https://asset.conrad.com/media10/add/160267/c1/-/en/002150839ML00/upute-za-rukovanje-2150839-devolo-magic-2-lan-triple-starter-kit-powerline-pocetni-komplet-8517-eu-powerline-2400-mbits.pdf): **off** |
+| Magic 2 LAN DINrail | 📖 Per the manual | [manual](https://gzhls.at/blob/ldb/6/5/c/2/4c34171483691f74e40ce8256bcd869835ec.pdf): **off** |
+| Magic 2 WiFi next | 📖 Per the manual | [manual](https://www.devolo.pl/media/30/b3/76/1753864182/Manual_devolo_Magic_2_WiFi_next_DE_EN_FR_NL.pdf): **off** |
+| Magic 2 WiFi 6 next | 📖 Per the manual | [manual](https://www.devolo.de/media/fa/30/62/1779284429/devolo_Magic_2_WiFi_6_next_DE_EN_ES_FR_NL.pdf): **off** |
+| Magic 2 WiFi 2-1 | 📖 Per the manual | [2018](https://images-eu.ssl-images-amazon.com/images/I/A1yG6-hfvDS.pdf): unclear¹<br>2021: **off** |
+
+<sub>¹ The 2018 WiFi manuals use “PowerSave” for standby, so they do not settle the question.</sub>
+
+Do not rely on the factory setting: power saving was on for both of our adapters. **Always check yours**, even on a Magic 2. Do you own a model we have not tested? [Share your results](../../../issues).
 
 ## Why it happens
 
@@ -142,7 +163,7 @@ Go back to **System > Management** on each adapter, check the power saving box a
 Barely. The Magic 1 LAN manual lists 3.2 W at most.
 
 **Is the setting on by default?**
-It depends on the version. The 2018 manual of the Magic 1 LAN says it is on, a later edition says it is off. Check yours.
+It depends on the model and its age, see [Affected models](#affected-models). Check yours.
 
 **Can the setting come back?**
 Yes, after a factory reset. Holding the adapter's button for more than 10 seconds erases your settings.

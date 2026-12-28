@@ -8,6 +8,7 @@ Diese Anleitung zeigt, wie du herausfindest, ob deine Powerline-Adapter die Lags
 > **Keine Zeit?** Öffne die Webseite **jedes** Adapters, gehe zu **System > Verwaltung**, entferne den Haken bei **Stromsparmodus aktiviert** und speichere. Details stehen in [Schritt 2](#schritt-2-stromsparmodus-ausschalten).
 
 - [Ist diese Anleitung etwas für dich?](#ist-diese-anleitung-etwas-für-dich)
+- [Betroffene Modelle](#betroffene-modelle)
 - [Woher das Problem kommt](#woher-das-problem-kommt)
 - [Schritt 1: Messen, bevor du etwas änderst](#schritt-1-messen-bevor-du-etwas-änderst)
 - [Schritt 2: Stromsparmodus ausschalten](#schritt-2-stromsparmodus-ausschalten)
@@ -34,7 +35,27 @@ Wir haben es mit diesem Aufbau getestet:
 | Am Router | devolo Magic 1 LAN 1-1 | 7.12.9.142 |
 | Am PC | devolo Magic 1 WiFi 2-1 | 6.0.1 |
 
-Das Spiel war Overwatch, unter Windows 10 mit Glasfaseranschluss. Der Magic 2 LAN hat laut Handbuch dieselbe Einstellung, wir haben ihn aber nicht getestet.
+Das Spiel war Overwatch, unter Windows 10 mit Glasfaseranschluss.
+
+## Betroffene Modelle
+
+Die Handbücher dieser Modelle beschreiben dieselbe Einstellung, und fast alle warnen vor höherer Latenz. Gemessen haben wir nur an zwei Modellen.
+
+| Modell | Status | Stromsparmodus ab Werk, laut Handbuch |
+|---|---|---|
+| Magic 1 LAN 1-1 | ✅ Getestet | [2018](https://www.avxperten.dk/files/179523/mmo_62343043_1542640444_7673_1294.pdf): **an**<br>[spätere Ausgabe](https://manuals.plus/m/2632798a6e080abc1bd605b765d27009933d9c4baff962d655dcbccfb9fc1a7f): **aus** |
+| Magic 1 WiFi 2-1 | ✅ Getestet | [2018](https://www.avxperten.dk/files/179519/mmo_62343046_1542618984_1914_27473.pdf): unklar¹<br>[2021](https://gzhls.at/blob/ldb/1/4/d/b/00d99cffc8207f0d111ad56a334b22cdbdc8.pdf): **aus** |
+| Magic 1 WiFi mini | 📖 Laut Handbuch | [Handbuch](https://m.media-amazon.com/images/I/B1kAgo6H3qS.pdf): **aus** |
+| Magic 2 LAN 1-1 | 📖 Laut Handbuch | [2018](https://asset.conrad.com/media10/add/160267/c1/-/de/001826344ML01/bedienungsanleitung-1826344-devolo-magic-2-lan-powerline-erweiterungsadapter-8255-ch-powerline-2400-mbits.pdf): **an**<br>[aktuelle Ausgabe](https://www.devolo.de/media/ab/ba/ea/1753864023/Manual_devolo_Magic_2_LAN_DE_EN_FR_NL.pdf): **aus** |
+| Magic 2 LAN triple | 📖 Laut Handbuch | [Handbuch](https://asset.conrad.com/media10/add/160267/c1/-/en/002150839ML00/upute-za-rukovanje-2150839-devolo-magic-2-lan-triple-starter-kit-powerline-pocetni-komplet-8517-eu-powerline-2400-mbits.pdf): **aus** |
+| Magic 2 LAN DINrail | 📖 Laut Handbuch | [Handbuch](https://gzhls.at/blob/ldb/6/5/c/2/4c34171483691f74e40ce8256bcd869835ec.pdf): **aus** |
+| Magic 2 WiFi next | 📖 Laut Handbuch | [Handbuch](https://www.devolo.pl/media/30/b3/76/1753864182/Manual_devolo_Magic_2_WiFi_next_DE_EN_FR_NL.pdf): **aus** |
+| Magic 2 WiFi 6 next | 📖 Laut Handbuch | [Handbuch](https://www.devolo.de/media/fa/30/62/1779284429/devolo_Magic_2_WiFi_6_next_DE_EN_ES_FR_NL.pdf): **aus** |
+| Magic 2 WiFi 2-1 | 📖 Laut Handbuch | [2018](https://images-eu.ssl-images-amazon.com/images/I/A1yG6-hfvDS.pdf): unklar¹<br>2021: **aus** |
+
+<sub>¹ Die WiFi-Handbücher von 2018 nennen den Standby „Stromsparmodus“. Sie lassen daher keinen Schluss zu.</sub>
+
+Verlass dich nicht auf die Werkseinstellung: Bei unseren beiden Adaptern war der Stromsparmodus eingeschaltet. **Sieh immer selbst nach**, auch bei einem Magic 2. Hast du eines der nicht getesteten Modelle? [Teile deine Messwerte](../../../issues).
 
 ## Woher das Problem kommt
 
@@ -142,7 +163,7 @@ Gehe bei jedem Adapter wieder zu **System > Verwaltung**, setze den Haken beim S
 Kaum. Das Handbuch des Magic 1 LAN nennt höchstens 3,2 W.
 
 **Ist die Einstellung ab Werk aktiv?**
-Das hängt von der Version ab. Laut Handbuch von 2018 ist sie beim Magic 1 LAN eingeschaltet, laut einer späteren Ausgabe ausgeschaltet. Sieh bei deinem Gerät nach.
+Das hängt von Modell und Baujahr ab, siehe [Betroffene Modelle](#betroffene-modelle). Sieh bei deinem Gerät nach.
 
 **Kann die Einstellung zurückkommen?**
 Ja, nach dem Zurücksetzen. Wer die Taste am Adapter länger als 10 Sekunden drückt, löscht seine Einstellungen.
