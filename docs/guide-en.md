@@ -1,4 +1,4 @@
-🌍 **English** ∙ [Français](guide-fr.md) ∙ [Home](../README.md)
+🌍 [Deutsch](guide-de.md) ∙ **English** ∙ [Français](guide-fr.md) ∙ [Home](../README.md)
 
 # Fix lag spikes on devolo Magic powerline adapters
 

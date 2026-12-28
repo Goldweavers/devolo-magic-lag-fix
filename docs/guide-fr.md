@@ -1,4 +1,4 @@
-🌍 [English](guide-en.md) ∙ **Français** ∙ [Accueil](../README.md)
+🌍 [Deutsch](guide-de.md) ∙ [English](guide-en.md) ∙ **Français** ∙ [Accueil](../README.md)
 
 # Supprimer les pics de lag des CPL devolo Magic
 
