@@ -13,7 +13,7 @@ This guide shows how to find out whether your powerline adapters cause your lag 
 - [Step 1: Measure before changing anything](#step-1-measure-before-changing-anything)
 - [Step 2: Turn off power saving mode](#step-2-turn-off-power-saving-mode)
 - [Step 3: Measure again](#step-3-measure-again)
-- [Our results](#our-results)
+- [My results](#my-results)
 - [Still lagging?](#still-lagging)
 - [What did not help](#what-did-not-help)
 - [Undo the change](#undo-the-change)
@@ -28,7 +28,7 @@ Yes, if:
 - your game freezes or shows a lag icon for a split second, again and again;
 - your download speed is fine.
 
-We tested it on this setup:
+I tested it on this setup:
 
 | Location | Adapter | Firmware |
 |---|---|---|
@@ -39,7 +39,7 @@ The game was Overwatch, on Windows 10 with a fiber connection.
 
 ## Affected models
 
-The manuals of these models describe the same setting, and almost all of them warn that latency may suffer. We only took measurements on two models.
+The manuals of these models describe the same setting, and almost all of them warn that latency may suffer. I only took measurements on two models.
 
 | Model | Status | Power saving out of the box, per the manual |
 |---|---|---|
@@ -55,7 +55,7 @@ The manuals of these models describe the same setting, and almost all of them wa
 
 <sub>¹ The 2018 WiFi manuals use “PowerSave” for standby, so they do not settle the question.</sub>
 
-Do not rely on the factory setting: power saving was on for both of our adapters. **Always check yours**, even on a Magic 2. Do you own a model we have not tested? [Share your results](../../../issues).
+Do not rely on the factory setting: power saving was on for both of my adapters. **Always check yours**, even on a Magic 2. Do you own a model I have not tested? [Share your results](../../../issues).
 
 ## Why it happens
 
@@ -114,7 +114,7 @@ Run the same command as in [Step 1](#step-1-measure-before-changing-anything) an
 
 Then play a few games. That is the test that matters.
 
-## Our results
+## My results
 
 Each column is a one-minute measurement on an idle PC, with 750 to 860 pings per target.
 
@@ -128,7 +128,7 @@ Each column is a one-minute measurement on an idle PC, with 750 to 860 pings per
 | Lost pings | 0 | 0 |
 
 > [!NOTE]
-> These numbers come from one home, with the game closed. We have not yet recorded a full game session since the change.
+> These numbers come from one home, with the game closed. I have not yet recorded a full game session since the change.
 
 ## Still lagging?
 
@@ -136,13 +136,13 @@ Try these in order:
 
 1. **Plug the adapters straight into the wall**, never into a power strip. A single outlet works better than one in a row of outlets.
 2. **Plug your power strip into the adapter's built-in socket**, if it has one. Its filter reduces interference from power supplies. Stay within the power limit printed on the adapter.
-3. **Check your processor.** On our PC, some freezes came from the processor reaching 100%. Limiting the frame rate in the game settings lowers the load.
+3. **Check your processor.** On my PC, some freezes came from the processor reaching 100%. Limiting the frame rate in the game settings lowers the load.
 4. **Try a long Ethernet cable** between the PC and the router for one evening. If the lag disappears, the powerline link is the cause.
 5. **Keep the cable** if you can. It is the only option that removes powerline delay completely.
 
 ## What did not help
 
-**Full power mode.** The **Powerline** page has a compatibility mode that lowers the signal to protect VDSL lines. We switched from automatic to **Full power**: the difference was too small to matter.
+**Full power mode.** The **Powerline** page has a compatibility mode that lowers the signal to protect VDSL lines. I switched from automatic to **Full power**: the difference was too small to matter.
 
 | | Power saving off | + Full power |
 |---|---|---|
@@ -151,7 +151,7 @@ Try these in order:
 
 If you or your neighbors use VDSL, keep the automatic mode.
 
-**Buying new adapters.** We almost did. Check this setting first, it is free.
+**Buying new adapters.** I almost did. Check this setting first, it is free.
 
 ## Undo the change
 
@@ -169,7 +169,7 @@ It depends on the model and its age, see [Affected models](#affected-models). Ch
 Yes, after a factory reset. Holding the adapter's button for more than 10 seconds erases your settings.
 
 **Does it work with other brands?**
-We only tested devolo Magic 1. If your adapters have a power saving option, the same before-and-after test applies.
+I only tested devolo Magic 1. If your adapters have a power saving option, the same before-and-after test applies.
 
 ## Sources
 

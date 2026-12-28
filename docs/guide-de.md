@@ -13,7 +13,7 @@ Diese Anleitung zeigt, wie du herausfindest, ob deine Powerline-Adapter die Lags
 - [Schritt 1: Messen, bevor du etwas änderst](#schritt-1-messen-bevor-du-etwas-änderst)
 - [Schritt 2: Stromsparmodus ausschalten](#schritt-2-stromsparmodus-ausschalten)
 - [Schritt 3: Erneut messen](#schritt-3-erneut-messen)
-- [Unsere Ergebnisse](#unsere-ergebnisse)
+- [Meine Ergebnisse](#meine-ergebnisse)
 - [Immer noch Lags?](#immer-noch-lags)
 - [Was nichts gebracht hat](#was-nichts-gebracht-hat)
 - [Änderung rückgängig machen](#änderung-rückgängig-machen)
@@ -28,7 +28,7 @@ Ja, wenn:
 - dein Spiel immer wieder für einen Sekundenbruchteil einfriert oder ein Lag-Symbol anzeigt;
 - deine Downloadgeschwindigkeit in Ordnung ist.
 
-Wir haben es mit diesem Aufbau getestet:
+Ich habe es mit diesem Aufbau getestet:
 
 | Standort | Adapter | Firmware |
 |---|---|---|
@@ -39,7 +39,7 @@ Das Spiel war Overwatch, unter Windows 10 mit Glasfaseranschluss.
 
 ## Betroffene Modelle
 
-Die Handbücher dieser Modelle beschreiben dieselbe Einstellung, und fast alle warnen vor höherer Latenz. Gemessen haben wir nur an zwei Modellen.
+Die Handbücher dieser Modelle beschreiben dieselbe Einstellung, und fast alle warnen vor höherer Latenz. Gemessen habe ich nur an zwei Modellen.
 
 | Modell | Status | Stromsparmodus ab Werk, laut Handbuch |
 |---|---|---|
@@ -55,7 +55,7 @@ Die Handbücher dieser Modelle beschreiben dieselbe Einstellung, und fast alle w
 
 <sub>¹ Die WiFi-Handbücher von 2018 nennen den Standby „Stromsparmodus“. Sie lassen daher keinen Schluss zu.</sub>
 
-Verlass dich nicht auf die Werkseinstellung: Bei unseren beiden Adaptern war der Stromsparmodus eingeschaltet. **Sieh immer selbst nach**, auch bei einem Magic 2. Hast du eines der nicht getesteten Modelle? [Teile deine Messwerte](../../../issues).
+Verlass dich nicht auf die Werkseinstellung: Bei meinen beiden Adaptern war der Stromsparmodus eingeschaltet. **Sieh immer selbst nach**, auch bei einem Magic 2. Hast du eines der nicht getesteten Modelle? [Teile deine Messwerte](../../../issues).
 
 ## Woher das Problem kommt
 
@@ -114,7 +114,7 @@ Führe denselben Befehl wie in [Schritt 1](#schritt-1-messen-bevor-du-etwas-änd
 
 Spiele danach ein paar Runden: Das ist der Test, der wirklich zählt.
 
-## Unsere Ergebnisse
+## Meine Ergebnisse
 
 Jede Spalte entspricht einer einminütigen Messung an einem PC im Leerlauf, mit 750 bis 860 Pings pro Ziel.
 
@@ -128,7 +128,7 @@ Jede Spalte entspricht einer einminütigen Messung an einem PC im Leerlauf, mit 
 | Verlorene Pings | 0 | 0 |
 
 > [!NOTE]
-> Diese Zahlen stammen aus einem einzigen Haushalt, bei geschlossenem Spiel. Eine vollständige Spielsitzung haben wir seit der Änderung noch nicht aufgezeichnet.
+> Diese Zahlen stammen aus einem einzigen Haushalt, bei geschlossenem Spiel. Eine vollständige Spielsitzung habe ich seit der Änderung noch nicht aufgezeichnet.
 
 ## Immer noch Lags?
 
@@ -136,13 +136,13 @@ Probiere es in dieser Reihenfolge:
 
 1. **Stecke die Adapter direkt in die Wandsteckdose**, nie in eine Steckdosenleiste. Eine einzelne Steckdose ist besser als eine in einer Reihe.
 2. **Stecke deine Steckdosenleiste in die integrierte Steckdose des Adapters**, falls er eine hat. Ihr Filter verringert Störungen durch Netzteile. Beachte die maximale Leistung, die auf dem Adapter steht.
-3. **Behalte deinen Prozessor im Blick.** Bei uns kamen einige Hänger vom Prozessor, der 100 % erreichte. Eine Begrenzung der Bildrate im Spiel entlastet ihn.
+3. **Behalte deinen Prozessor im Blick.** Bei mir kamen einige Hänger vom Prozessor, der 100 % erreichte. Eine Begrenzung der Bildrate im Spiel entlastet ihn.
 4. **Teste einen Abend lang ein langes Ethernet-Kabel** zwischen PC und Router. Verschwinden die Lags, liegt es an der Powerline-Verbindung.
 5. **Lass das Kabel liegen**, wenn du kannst. Nur so verschwindet die Verzögerung durch Powerline vollständig.
 
 ## Was nichts gebracht hat
 
-**Volle Sendeleistung.** Auf der Seite **Powerline** gibt es einen Kompatibilitätsmodus, der das Signal abschwächt, um VDSL-Leitungen zu schützen. Wir haben von automatisch auf volle Leistung (**Full power**) umgestellt: Der Unterschied ist zu klein, um zu zählen.
+**Volle Sendeleistung.** Auf der Seite **Powerline** gibt es einen Kompatibilitätsmodus, der das Signal abschwächt, um VDSL-Leitungen zu schützen. Ich habe von automatisch auf volle Leistung (**Full power**) umgestellt: Der Unterschied ist zu klein, um zu zählen.
 
 | | Ohne Stromsparmodus | + Full power |
 |---|---|---|
@@ -151,7 +151,7 @@ Probiere es in dieser Reihenfolge:
 
 Wenn du oder deine Nachbarn VDSL nutzen, lass den automatischen Modus eingeschaltet.
 
-**Neue Adapter kaufen.** Das hätten wir fast getan. Prüfe zuerst diese Einstellung, sie kostet nichts.
+**Neue Adapter kaufen.** Das hätte ich fast getan. Prüfe zuerst diese Einstellung, sie kostet nichts.
 
 ## Änderung rückgängig machen
 
@@ -169,7 +169,7 @@ Das hängt von Modell und Baujahr ab, siehe [Betroffene Modelle](#betroffene-mod
 Ja, nach dem Zurücksetzen. Wer die Taste am Adapter länger als 10 Sekunden drückt, löscht seine Einstellungen.
 
 **Funktioniert das auch bei anderen Marken?**
-Wir haben nur devolo Magic 1 getestet. Haben deine Adapter eine Stromsparfunktion, kannst du denselben Vorher-Nachher-Test machen.
+Ich habe nur devolo Magic 1 getestet. Haben deine Adapter eine Stromsparfunktion, kannst du denselben Vorher-Nachher-Test machen.
 
 ## Quellen
 

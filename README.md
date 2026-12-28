@@ -2,7 +2,7 @@
 
 # Lag-Spitzen bei devolo Magic Powerline-Adaptern beheben
 
-Dein Speedtest ist super, aber dein Onlinespiel friert ständig für einen Sekundenbruchteil ein? Bei unseren devolo Magic 1 Adaptern kam der größte Teil der Verzögerung von einem einzigen Häkchen: dem **Stromsparmodus**.
+Dein Speedtest ist super, aber dein Onlinespiel friert ständig für einen Sekundenbruchteil ein? Bei meinen devolo Magic 1 Adaptern kam der größte Teil der Verzögerung von einem einzigen Häkchen: dem **Stromsparmodus**.
 
 | Ping zum Router | Vorher | Nachher |
 |---|---|---|
@@ -19,7 +19,7 @@ Keine neue Hardware, keine Software, und jederzeit rückgängig zu machen.
 
 ## 🇬🇧 In English
 
-Your speed test looks great, but your online game keeps freezing for a split second? On our devolo Magic 1 adapters, most of the delay came from one checkbox: **power saving mode**.
+Your speed test looks great, but your online game keeps freezing for a split second? On my devolo Magic 1 adapters, most of the delay came from one checkbox: **power saving mode**.
 
 No new hardware, no software to install, and you can undo it at any time.
 
@@ -31,7 +31,7 @@ No new hardware, no software to install, and you can undo it at any time.
 
 ## 🇫🇷 En français
 
-Votre test de débit est excellent, mais votre jeu en ligne se fige sans arrêt une fraction de seconde ? Sur nos CPL devolo Magic 1, l'essentiel du retard venait d'une simple case à cocher : le **mode d'économie d'énergie**.
+Votre test de débit est excellent, mais votre jeu en ligne se fige sans arrêt une fraction de seconde ? Sur mes CPL devolo Magic 1, l'essentiel du retard venait d'une simple case à cocher : le **mode d'économie d'énergie**.
 
 Aucun matériel à acheter, aucun logiciel à installer, et c'est réversible à tout moment.
 

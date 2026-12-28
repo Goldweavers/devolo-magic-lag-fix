@@ -13,7 +13,7 @@ Ce guide explique comment savoir si vos CPL provoquent vos micro-coupures, et co
 - [Étape 1 : mesurer avant de changer quoi que ce soit](#étape-1--mesurer-avant-de-changer-quoi-que-ce-soit)
 - [Étape 2 : désactiver l'économie d'énergie](#étape-2--désactiver-léconomie-dénergie)
 - [Étape 3 : mesurer à nouveau](#étape-3--mesurer-à-nouveau)
-- [Nos résultats](#nos-résultats)
+- [Mes résultats](#mes-résultats)
 - [Toujours du lag ?](#toujours-du-lag-)
 - [Ce qui n'a rien changé](#ce-qui-na-rien-changé)
 - [Revenir en arrière](#revenir-en-arrière)
@@ -28,7 +28,7 @@ Oui, si :
 - votre jeu se fige ou affiche une icône de lag une fraction de seconde, encore et encore ;
 - votre débit de téléchargement est bon.
 
-Nous l'avons testé sur cette installation :
+Je l'ai testé sur cette installation :
 
 | Emplacement | Boîtier | Microprogramme |
 |---|---|---|
@@ -39,7 +39,7 @@ Le jeu était Overwatch, sous Windows 10 avec une connexion fibre.
 
 ## Modèles concernés
 
-Les manuels de ces modèles décrivent le même réglage, et presque tous préviennent que la latence peut en souffrir. Nous n'avons fait des mesures que sur deux modèles.
+Les manuels de ces modèles décrivent le même réglage, et presque tous préviennent que la latence peut en souffrir. Je n'ai fait des mesures que sur deux modèles.
 
 | Modèle | Statut | Économie d'énergie d'origine, selon le manuel |
 |---|---|---|
@@ -55,7 +55,7 @@ Les manuels de ces modèles décrivent le même réglage, et presque tous prévi
 
 <sub>¹ Les manuels WiFi de 2018 appellent « PowerSave » le mode veille. Ils ne permettent donc pas de conclure.</sub>
 
-Ne vous fiez pas au réglage d'origine : l'économie d'énergie était activée sur nos deux boîtiers. **Vérifiez toujours le vôtre**, même sur un Magic 2. Vous avez un modèle que nous n'avons pas testé ? [Partagez vos mesures](../../../issues).
+Ne vous fiez pas au réglage d'origine : l'économie d'énergie était activée sur mes deux boîtiers. **Vérifiez toujours le vôtre**, même sur un Magic 2. Vous avez un modèle que je n'ai pas testé ? [Partagez vos mesures](../../../issues).
 
 ## D'où vient le problème
 
@@ -114,7 +114,7 @@ Relancez la même commande qu'à l'[étape 1](#étape-1--mesurer-avant-de-change
 
 Jouez ensuite quelques parties : c'est le test qui compte vraiment.
 
-## Nos résultats
+## Mes résultats
 
 Chaque colonne correspond à une minute de mesure sur un PC au repos, avec 750 à 860 pings par destination.
 
@@ -128,7 +128,7 @@ Chaque colonne correspond à une minute de mesure sur un PC au repos, avec 750 �
 | Pings perdus | 0 | 0 |
 
 > [!NOTE]
-> Ces chiffres viennent d'un seul logement, jeu fermé. Nous n'avons pas encore enregistré de partie complète depuis le changement.
+> Ces chiffres viennent d'un seul logement, jeu fermé. Je n'ai pas encore enregistré de partie complète depuis le changement.
 
 ## Toujours du lag ?
 
@@ -136,13 +136,13 @@ Essayez dans cet ordre :
 
 1. **Branchez les boîtiers directement au mur**, jamais sur une multiprise. Une prise seule vaut mieux qu'une prise au milieu d'une rangée.
 2. **Branchez votre multiprise sur la prise intégrée du boîtier**, s'il en a une. Son filtre réduit les parasites des alimentations. Respectez la puissance maximale indiquée sur le boîtier.
-3. **Surveillez votre processeur.** Sur notre PC, certains gels venaient du processeur, qui montait à 100 %. Limiter le nombre d'images par seconde dans le jeu le soulage.
+3. **Surveillez votre processeur.** Sur mon PC, certains gels venaient du processeur, qui montait à 100 %. Limiter le nombre d'images par seconde dans le jeu le soulage.
 4. **Essayez un long câble Ethernet** entre le PC et la box le temps d'une soirée. Si le lag disparaît, c'est bien la liaison CPL.
 5. **Gardez le câble** si vous le pouvez. C'est la seule solution qui supprime complètement le retard du CPL.
 
 ## Ce qui n'a rien changé
 
-**La pleine puissance.** La page **CPL** propose un mode de compatibilité qui réduit le signal pour protéger les lignes VDSL. Nous sommes passés du mode automatique à **Pleine puissance** : l'écart est trop faible pour compter.
+**La pleine puissance.** La page **CPL** propose un mode de compatibilité qui réduit le signal pour protéger les lignes VDSL. J'ai remplacé le mode automatique par **Pleine puissance** : l'écart est trop faible pour compter.
 
 | | Sans économie d'énergie | + Pleine puissance |
 |---|---|---|
@@ -151,7 +151,7 @@ Essayez dans cet ordre :
 
 Si vous ou vos voisins êtes en VDSL, gardez le mode automatique.
 
-**Acheter de nouveaux CPL.** Nous avons failli le faire. Vérifiez d'abord ce réglage, c'est gratuit.
+**Acheter de nouveaux CPL.** J'ai failli le faire. Vérifiez d'abord ce réglage, c'est gratuit.
 
 ## Revenir en arrière
 
@@ -169,7 +169,7 @@ Cela dépend du modèle et de son âge, voir [Modèles concernés](#modèles-con
 Oui, après une réinitialisation. Appuyer plus de 10 secondes sur le bouton du boîtier efface vos réglages.
 
 **Est-ce que ça marche avec d'autres marques ?**
-Nous n'avons testé que des devolo Magic 1. Si vos CPL ont une option d'économie d'énergie, le même test avant/après s'applique.
+Je n'ai testé que des devolo Magic 1. Si vos CPL ont une option d'économie d'énergie, le même test avant/après s'applique.
 
 ## Sources
 
