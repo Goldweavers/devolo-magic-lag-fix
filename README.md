@@ -1,13 +1,23 @@
-🌍 **[English guide](docs/guide-en.md)** ∙ **[Guide en français](docs/guide-fr.md)**
+🌍 **[Anleitung auf Deutsch](docs/guide-de.md)** ∙ **[English guide](docs/guide-en.md)** ∙ **[Guide en français](docs/guide-fr.md)**
 
-# Fix lag spikes on devolo Magic powerline adapters
+# Lag-Spitzen bei devolo Magic Powerline-Adaptern beheben
 
-Your speed test looks great, but your online game keeps freezing for a split second? On our devolo Magic 1 adapters, most of the delay came from one checkbox: **power saving mode**.
+Dein Speedtest ist super, aber dein Onlinespiel friert ständig für einen Sekundenbruchteil ein? Bei unseren devolo Magic 1 Adaptern kam der größte Teil der Verzögerung von einem einzigen Häkchen: dem **Stromsparmodus**.
 
-| Ping to the router | Before | After |
+| Ping zum Router | Vorher | Nachher |
 |---|---|---|
 | Median | 5 ms | **1 ms** |
-| Worst spike | 115 ms | **17 ms** |
+| Schlechtester Wert | 115 ms | **17 ms** |
+
+Keine neue Hardware, keine Software, und jederzeit rückgängig zu machen.
+
+**➡️ [Zur Anleitung auf Deutsch](docs/guide-de.md)**
+
+---
+
+## 🇬🇧 In English
+
+Your speed test looks great, but your online game keeps freezing for a split second? On our devolo Magic 1 adapters, most of the delay came from one checkbox: **power saving mode**.
 
 No new hardware, no software to install, and you can undo it at any time.
 
@@ -25,14 +35,16 @@ Aucun matériel à acheter, aucun logiciel à installer, et c'est réversible à
 
 ---
 
-## Contributing / Contribuer
+## Mitmachen / Contributing / Contribuer
+
+Hat es bei einem anderen Modell geklappt? [Eröffne ein Issue](../../issues) mit Modell, Firmware-Version und deinen Pings vorher und nachher.
 
 Did it work on another model? [Open an issue](../../issues) with your adapter model, firmware version, and ping results before and after.
 
 Ça a marché sur un autre modèle ? [Ouvrez une issue](../../issues) avec le modèle, la version du microprogramme et vos pings avant et après.
 
-<sub>Independent guide, not affiliated with devolo or Blizzard Entertainment. / Guide indépendant, sans lien avec devolo ni Blizzard Entertainment.</sub>
-
-## License / Licence
+## Lizenz / License / Licence
 
 [CC BY 4.0](LICENSE) © [Goldweavers](https://github.com/Goldweavers)
+
+<sub>Unabhängige Anleitung, keine Verbindung zu devolo oder Blizzard Entertainment. / Independent guide, not affiliated with devolo or Blizzard Entertainment. / Guide indépendant, sans lien avec devolo ni Blizzard Entertainment.</sub>
