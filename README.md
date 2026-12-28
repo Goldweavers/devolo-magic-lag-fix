@@ -1,0 +1,34 @@
+🌍 **[English guide](docs/guide-en.md)** ∙ **[Guide en français](docs/guide-fr.md)**
+
+# Fix lag spikes on devolo Magic powerline adapters
+
+Your speed test looks great, but your online game keeps freezing for a split second? On our devolo Magic 1 adapters, the culprit was one checkbox: **power saving mode**.
+
+| Ping to the router | Before | After |
+|---|---|---|
+| Median | 5 ms | **1 ms** |
+| Worst spike | 115 ms | **17 ms** |
+
+No new hardware, no software to install, and you can undo it at any time.
+
+**➡️ [Read the guide in English](docs/guide-en.md)**
+
+---
+
+## 🇫🇷 En français
+
+Votre test de débit est excellent, mais votre jeu en ligne se fige sans arrêt une fraction de seconde ? Sur nos CPL devolo Magic 1, le coupable était une simple case à cocher : le **mode d'économie d'énergie**.
+
+Aucun matériel à acheter, aucun logiciel à installer, et c'est réversible à tout moment.
+
+**➡️ [Lire le guide en français](docs/guide-fr.md)**
+
+---
+
+## Contributing / Contribuer
+
+Did it work on another model? [Open an issue](../../issues) with your adapter model, firmware version, and ping results before and after.
+
+Ça a marché sur un autre modèle ? [Ouvrez une issue](../../issues) avec le modèle, la version du microprogramme et vos pings avant et après.
+
+<sub>Independent guide, not affiliated with devolo or Blizzard Entertainment. / Guide indépendant, sans lien avec devolo ni Blizzard Entertainment.</sub>
